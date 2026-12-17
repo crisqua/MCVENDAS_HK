@@ -22,7 +22,7 @@
     --white-dim: #b0a898;
     --serif: 'Cormorant Garamond', Georgia, serif;
     --sans: 'Barlow', sans-serif;
-    --promo-h: 64px;
+    --promo-h: 0px;
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -1045,17 +1045,6 @@
 </head>
 <body>
 
-<!-- EVENTO DO MÊS -->
-<div class="promo-bar" id="promoBar">
-  <div class="promo-link">
-    <span class="promo-eyebrow">Evento do mês</span>
-    <span class="promo-copy"><strong>Liderança Sob Pressão</strong> — imersão ao vivo · 26 de setembro</span>
-    <span class="promo-closed">Inscrições encerradas</span>
-  </div>
-  <span class="promo-arrow promo-arrow-disabled" aria-disabled="true">Garantir vaga →</span>
-  <button class="promo-close" onclick="closePromoBar()" aria-label="Fechar aviso">×</button>
-</div>
-
 <!-- NAV -->
 <nav>
   <a href="/mc-treinamentos" class="nav-logo">
@@ -1770,23 +1759,6 @@
     window.addEventListener('resize', function() {
       if (window.innerWidth > 1024) closeMenu();
     });
-  })();
-
-  // Evento do mês
-  function closePromoBar() {
-    document.documentElement.style.setProperty('--promo-h', '0px');
-    document.getElementById('promoBar').style.display = 'none';
-  }
-  // A barra agora pode ter 1 linha (desktop) ou 2 linhas (mobile, texto quebrado),
-  // então a altura reservada pro menu/hero é medida de verdade em vez de fixa.
-  (function() {
-    var promoBar = document.getElementById('promoBar');
-    function syncPromoHeight() {
-      if (promoBar.style.display === 'none') return;
-      document.documentElement.style.setProperty('--promo-h', promoBar.offsetHeight + 'px');
-    }
-    syncPromoHeight();
-    window.addEventListener('resize', syncPromoHeight);
   })();
 
   // Carrossel de depoimentos
