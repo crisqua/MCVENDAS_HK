@@ -206,7 +206,7 @@
   }
   .hero-content {
     position: relative; z-index: 2;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 6rem;
+    display: grid; grid-template-columns: 1fr 1.1fr; gap: 4rem;
     align-items: stretch; max-width: 1200px; width: 100%;
   }
   .hero-left {
@@ -342,6 +342,23 @@
   }
   .hero-diag-desc {
     color: var(--white-dim); font-size: .85rem; line-height: 1.65;
+  }
+
+
+  .hero-visual { justify-content: flex-start; padding-top: 0; padding-left: 1.5rem; }
+  .hero-banner-wrap { width: min(100%, 680px); align-self: flex-end; }
+  .hero-banner { margin-top: calc(clamp(3.2rem, 5.5vw, 5.6rem) * .3); display: block; width: 100%; border: 1px solid rgba(196,90,0,.25); transition: border-color .3s, transform .3s; }
+  .hero-banner:hover { border-color: rgba(196,90,0,.6); transform: translateY(-2px); }
+  .hero-banner img { display: block; width: 100%; height: auto; }
+  #diagnosticos { padding: 4rem 4rem 5rem; }
+  .diag-strip { flex-direction: row; gap: 1.5rem; }
+  .diag-strip .hero-diag-item { flex: 1; }
+  @media (max-width: 900px) {
+    #diagnosticos { padding: 3rem 1.5rem 4rem; }
+    .diag-strip { flex-direction: column; gap: 1rem; }
+    .hero-visual { padding-top: 0; padding-left: 0; }
+    .hero-banner-wrap { align-self: flex-start; width: 100%; }
+    .hero-banner { margin-top: 0; }
   }
 
   /* ── SECTION BASE ── */
@@ -1105,9 +1122,22 @@
       </div>
     </div>
     <div class="hero-visual anim anim-d3">
-      <div class="diag-eyebrow">Diagnóstico Gratuito</div>
-      <div class="hero-diag">
-        <a href="/risco-silencioso" class="hero-diag-item">
+     <div class="hero-banner-wrap">
+      <div class="hero-eyebrow">Palestras 2027</div>
+      <a href="downloads/palestras-2027-madalena-carvalho.pdf" download="Palestras 2027 - Madalena Carvalho.pdf" class="hero-banner" aria-label="Baixar o portfólio de palestras 2027 em PDF">
+        <img src="assets/palestras-2027-banner.jpg" alt="Palestras 2027 — Cinco temas. Questões reais. Conversas que fazem diferença nos negócios. Conheça nosso portfólio." width="1536" height="1024">
+      </a>
+     </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIAGNÓSTICOS GRATUITOS -->
+<section id="diagnosticos">
+  <div class="container">
+    <div class="diag-eyebrow">Diagnóstico Gratuito</div>
+    <div class="hero-diag diag-strip">
+<a href="/risco-silencioso" class="hero-diag-item">
           <div class="hero-diag-head">
             <strong>01</strong>
             <span class="hero-diag-title">Risco Operacional Silencioso™</span>
@@ -1128,7 +1158,6 @@
           </div>
           <p class="hero-diag-desc">Mapeie o comportamento gerencial que o DRE não captura e descubra o custo invisível na sua operação.</p>
         </a>
-      </div>
     </div>
   </div>
 </section>
