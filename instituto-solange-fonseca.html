@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instituto Solange Fonseca | Master Terapeuta TRG em São Paulo</title>
+<meta name="claude:search" content="Página institucional de uma terapeuta, com apresentação, serviços e formas de agendamento por WhatsApp ou telefone. Visual elegante em azul-marinho, dourado e marfim, com títulos em serifa. Também conhecida como landing page de consultório ou site de terapeuta.">
+<meta name="description" content="Atendimento individual em Terapia de Reprocessamento Generativo (TRG) para crianças a partir de 3 anos, adolescentes e adultos, presencial em São Paulo ou on-line.">
+<meta property="og:title" content="Instituto Solange Fonseca | Master Terapeuta TRG">
+<meta property="og:description" content="Cada história merece ser acolhida. Cada experiência merece ser compreendida.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-solange-fonseca-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-solange-fonseca.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon-solange-fonseca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0C2043;
+  --primary:#112548;
+  --gold:#D1AA6E;
+  --bg:#FAF6EE;
+  --secondary:#F1EADC;
+  --muted:#48566C;
+  --border:oklch(0.88 0.03 82);
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Jost',system-ui,sans-serif;
+  --navy-fg:oklch(0.95 0.015 85);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--muted);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--primary)}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.wrap{max-width:1152px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.3em;color:var(--gold);margin-bottom:20px}
+
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:24px;padding-bottom:24px}
+header img{height:80px;width:auto;margin:-16px 0}
+nav{display:none;gap:32px;font-size:14px}
+nav a:hover{color:var(--primary)}
+
+.btns{display:flex;flex-direction:column;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;font-size:14px;letter-spacing:.03em;border:1px solid transparent;transition:opacity .2s,border-color .2s}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{opacity:.9}
+.btn-line{border-color:rgba(17,37,72,.3);color:var(--primary)}
+.btn-line:hover{border-color:var(--gold)}
+.light .btn-line{border-color:oklch(0.95 0.015 85 / .4);color:var(--navy-fg)}
+.light .btn-line:hover{border-color:var(--gold)}
+
+.hero{padding-top:64px;padding-bottom:112px}
+.hero h1{max-width:896px;font-size:40px;line-height:1.15}
+.hero h1 em{color:var(--gold)}
+.hero p.lead{margin-top:32px;max-width:576px;font-size:18px;line-height:1.7}
+.hero .btns{margin-top:40px}
+
+#sobre{border-top:1px solid var(--border)}
+.sobre{display:grid;gap:64px;padding-top:96px;padding-bottom:96px}
+.sobre h2{font-size:40px}
+.cargo{margin-top:12px;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold)}
+.foto{margin-top:40px;aspect-ratio:4/5;width:100%;max-width:384px;border:1px solid var(--border);background:var(--secondary)}
+.sobre .txt{font-size:18px;line-height:1.7}
+.sobre .txt p+p{margin-top:24px}
+.sobre h3{margin:48px 0 20px;font-size:26px}
+.formacoes{border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.formacoes li{display:flex;align-items:center;gap:16px;padding:12px 0;font-size:16px}
+.formacoes li+li{border-top:1px solid var(--border)}
+.formacoes li::before{content:"";width:20px;height:1px;background:var(--gold);flex:none}
+.nota{margin-top:20px;font-size:14px}
+
+#atendimento{background:var(--secondary)}
+.atend{padding-top:96px;padding-bottom:96px}
+.atend h2{max-width:672px;font-size:40px;line-height:1.15}
+.cards{margin-top:56px;display:grid;gap:1px;background:var(--border)}
+.card{background:var(--secondary);padding:32px}
+.card h3{font-size:26px;line-height:1.25}
+.card p{margin-top:16px;font-size:14px;line-height:1.7}
+.fecho{margin-top:80px;display:grid;gap:40px}
+.fecho .a{font-family:var(--serif);font-size:25px;line-height:1.35;color:var(--primary)}
+.fecho .b{font-size:18px;line-height:1.7}
+
+#agendar{background:var(--navy);color:var(--navy-fg)}
+.agenda{display:grid;gap:56px;padding-top:96px;padding-bottom:96px}
+#agendar h2{color:var(--navy-fg);font-size:40px;line-height:1.15}
+#agendar .lead{margin-top:24px;max-width:448px;opacity:.8}
+#agendar .btns{margin-top:40px}
+.contatos{align-self:center;border-left:1px solid rgba(209,170,110,.4);padding-left:32px;display:grid;gap:28px}
+.contatos li{display:flex;gap:16px}
+.contatos svg{width:20px;height:20px;margin-top:4px;color:var(--gold);flex:none}
+.contatos small{display:block;font-size:14px;opacity:.7}
+.contatos .v{font-size:18px}
+.contatos a.v:hover{color:var(--gold)}
+footer{border-top:1px solid rgba(250,246,238,.15)}
+footer .wrap{display:flex;flex-direction:column;gap:8px;max-width:none;padding:32px 40px;font-size:13px;color:#fff}
+
+@media(min-width:768px){
+  nav{display:flex}
+  header img{height:96px}
+  .btns{flex-direction:row}
+  .hero{padding-top:96px}
+  .hero h1{font-size:60px}
+  .sobre{grid-template-columns:1fr 1.3fr}
+  .sobre h2,.atend h2,#agendar h2{font-size:48px}
+  .cards{grid-template-columns:repeat(4,1fr)}
+  .fecho{grid-template-columns:1fr 1fr}
+  .agenda{grid-template-columns:1fr 1fr}
+  footer .wrap{flex-direction:row;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="#"><img src="assets/logo-solange-fonseca.webp" alt="Solange Fonseca — Terapeuta TRG"></a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#agendar">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero">
+  <p class="eyebrow">Instituto Solange Fonseca</p>
+  <h1>Cada história merece ser acolhida. <em>Cada experiência merece ser compreendida.</em></h1>
+  <p class="lead">Atendimento individual em Terapia de Reprocessamento Generativo (TRG) para crianças a partir de 3 anos, adolescentes e adultos, presencial em São Paulo ou on-line.</p>
+  <div class="btns">
+    <a class="btn btn-gold" href="https://wa.me/5511951046243?text=Ol%C3%A1%2C%20Solange!%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Agendar pelo WhatsApp</a>
+    <a class="btn btn-line" href="tel:+5511951046243"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Ligar para agendar</a>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap sobre">
+    <div>
+      <p class="eyebrow">Quem é Solange</p>
+      <h2>Solange Fonseca</h2>
+      <p class="cargo">Master Terapeuta TRG</p>
+      <!-- Espaço reservado para foto (igual ao original). Trocar por <img> quando houver foto. -->
+      <div class="foto" aria-hidden="true"></div>
+    </div>
+    <div class="txt">
+      <p>Com seis anos de atuação na área terapêutica, Solange Fonseca é Master Terapeuta em Terapia de Reprocessamento Generativo (TRG), formada pelo Instituto Brasileiro de Formação de Terapeutas.</p>
+      <p>Sua atuação é voltada ao atendimento individual de crianças a partir de 3 anos, adolescentes e adultos, utilizando a TRG como abordagem terapêutica, em sessões presenciais ou on-line.</p>
+      <h3>Formações complementares</h3>
+      <ul class="formacoes">
+        <li>Transtornos Graves</li>
+        <li>Ansiedade e Transtornos Sonoros</li>
+        <li>Transtornos Alimentares e de Imagem</li>
+        <li>Traumas e Fobias</li>
+        <li>Transtornos Sexuais</li>
+        <li>TRG Kids (especialização)</li>
+        <li>Psicossomática</li>
+      </ul>
+      <p class="nota">Formações de estudo e aprofundamento dentro da abordagem TRG.</p>
+    </div>
+  </div>
+</section>
+
+<section id="atendimento">
+  <div class="wrap atend">
+    <p class="eyebrow">O que ela faz</p>
+    <h2>Um espaço de escuta e cuidado emocional</h2>
+    <div class="cards">
+      <div class="card"><h3>Terapia de Reprocessamento Generativo</h3><p>Abordagem terapêutica que conduz todo o atendimento.</p></div>
+      <div class="card"><h3>Atendimento individual</h3><p>Sessões dedicadas a uma escuta atenta e reservada.</p></div>
+      <div class="card"><h3>Crianças a partir de 3 anos, adolescentes e adultos</h3><p>Acompanhamento pensado para cada fase da vida.</p></div>
+      <div class="card"><h3>Presencial ou on-line</h3><p>Consultório em São Paulo ou sessões a distância.</p></div>
+    </div>
+    <div class="fecho">
+      <p class="a">O Instituto Solange Fonseca nasce do compromisso com o cuidado emocional, oferecendo um espaço de escuta e atendimento terapêutico por meio da Terapia de Reprocessamento Generativo.</p>
+      <p class="b">Acreditamos que compreender as experiências que carregamos é um passo importante para construir novas possibilidades na relação consigo mesmo e com a vida.</p>
+    </div>
+  </div>
+</section>
+
+<section id="agendar" class="light">
+  <div class="wrap agenda">
+    <div>
+      <p class="eyebrow">Como agendar</p>
+      <h2>Agende seu atendimento</h2>
+      <p class="lead">Entre em contato pelo WhatsApp ou por telefone para combinar o melhor horário, presencial ou on-line.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="https://wa.me/5511951046243?text=Ol%C3%A1%2C%20Solange!%20Gostaria%20de%20agendar%20um%20atendimento." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>Agendar pelo WhatsApp</a>
+        <a class="btn btn-line" href="tel:+5511951046243"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Ligar para agendar</a>
+      </div>
+    </div>
+    <ul class="contatos">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg><div><small>Telefone e WhatsApp</small><a class="v" href="tel:+5511951046243">+55 11 95104-6243</a></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><div><small>Horário para agendamento</small><p class="v">Segunda a sexta, das 9h às 18h</p></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><div><small>Localização</small><p class="v">São Paulo, SP · e on-line</p></div></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg><div><small>Instagram</small><a class="v" href="https://www.instagram.com/solangefonsecaterapeuta.trg/" target="_blank" rel="noopener">@solangefonsecaterapeuta.trg</a></div></li>
+    </ul>
+  </div>
+  <footer>
+    <div class="wrap">
+      <p>© <span id="ano">2026</span> Instituto Solange Fonseca</p>
+      <p>A TRG não substitui acompanhamento médico ou psicológico.</p>
+    </div>
+  </footer>
+</section>
+</main>
+
+<script>document.getElementById('ano').textContent=new Date().getFullYear();</script>
+</body>
+</html>
