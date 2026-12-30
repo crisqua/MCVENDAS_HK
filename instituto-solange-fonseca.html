@@ -63,7 +63,7 @@ nav a:hover{color:var(--primary)}
 .sobre{display:grid;gap:64px;padding-top:96px;padding-bottom:96px}
 .sobre h2{font-size:40px}
 .cargo{margin-top:12px;font-family:var(--serif);font-style:italic;font-size:22px;color:var(--gold)}
-.foto{margin-top:40px;aspect-ratio:4/5;width:100%;max-width:384px;border:1px solid var(--border);background:var(--secondary)}
+.foto{margin-top:40px;aspect-ratio:4/5;width:100%;max-width:280px;height:auto;border:1px solid var(--border);background:var(--secondary);object-fit:cover;object-position:center top;display:block}
 .sobre .txt{font-size:18px;line-height:1.7}
 .sobre .txt p+p{margin-top:24px}
 .sobre h3{margin:48px 0 20px;font-size:26px}
@@ -143,8 +143,7 @@ footer .wrap{display:flex;flex-direction:column;gap:8px;max-width:none;padding:3
       <p class="eyebrow">Quem é Solange</p>
       <h2>Solange Fonseca</h2>
       <p class="cargo">Master Terapeuta TRG</p>
-      <!-- Espaço reservado para foto (igual ao original). Trocar por <img> quando houver foto. -->
-      <div class="foto" aria-hidden="true"></div>
+      <img class="foto" src="assets/solange-fonseca.jpg" alt="Solange Fonseca, Master Terapeuta TRG" width="1135" height="1386" loading="lazy">
     </div>
     <div class="txt">
       <p>Com seis anos de atuação na área terapêutica, Solange Fonseca é Master Terapeuta em Terapia de Reprocessamento Generativo (TRG), formada pelo Instituto Brasileiro de Formação de Terapeutas.</p>
